@@ -1,7 +1,7 @@
 ## Aplicando lo Aprendido 0 - POO
 
 ### Encapsulamiento
-En la solución apliqué el **principio de encapsulamiento** declarando los atributos de cada clase como `private`. De esta manera, no son accesibles directamente desde afuera de la clase, y esto me asegura que la modificación de dichos atributos se realice por los **metodos públicos getter y setter**. Esto me sirve para proteger la integridad de los datos y evita accesos indebidos que puedan ocasionar probelmas. 
+- En la solución apliqué el **principio de encapsulamiento** declarando los atributos de cada clase como `private`. De esta manera, no son accesibles directamente desde afuera de la clase, y esto me asegura que la modificación de dichos atributos se realice por los **metodos públicos getter y setter**. Esto me sirve para proteger la integridad de los datos y evita accesos indebidos que puedan ocasionar probelmas. 
 Por ejemplo, en la clase `Estudiante`, atributos como `nombre`, `apellido`, `edad` y `carrera` se manejan solo por medio de sus metodos `get` y `set`.
 ---
 
